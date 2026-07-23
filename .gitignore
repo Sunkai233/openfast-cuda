@@ -1,0 +1,11 @@
+# 开发脚手架(含内部服务器路径,不公开)
+_*.sh
+_*.py
+# NREL OpenFAST 原码参考副本(不重新分发)
+_ref_*
+# 构建产物
+*.o
+*.out
+a.out
+*.mod
+build/

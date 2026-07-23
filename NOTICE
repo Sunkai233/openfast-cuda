@@ -1,0 +1,8 @@
+openfast-cuda
+Copyright 2026 Sunkai233
+
+This project reimplements computational modules of OpenFAST
+(https://github.com/OpenFAST/openfast) in CUDA/C++.
+OpenFAST is developed by the U.S. National Renewable Energy Laboratory (NREL)
+and licensed under the Apache License 2.0.
+Original OpenFAST Copyright the OpenFAST authors / NREL.
